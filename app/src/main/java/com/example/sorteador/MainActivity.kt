@@ -16,5 +16,10 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        fun sortear(view:view){
+            val textResultado= findViewById<textview>(R.id.textResultado)
+            val numero= Random.nextint(11) //de 0 a 10
+            textResultado.setText("numero sorteado: $numero")
+        }
     }
-}j''
+}
